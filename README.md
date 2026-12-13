@@ -12,7 +12,7 @@ A disciplined Pump.fun paper-trading bot: only mature curves with broad accelera
 python3 main.py
 ```
 
-Design note: Disciplined Pump.fun paper bot: probe, pyramid, stop-loss, trailing exit. Built for this bounty in one sitting, kept deliberately small and self-contained so the entry does exactly what the brief asks and nothing it does not.
+Design note: Disciplined Pump.fun paper bot: probe, pyramid, stop-loss, trailing exit. Earlier iterations that bought bigger and earlier lost heavily on the dev window; shrinking the probe and demanding broad buy pressure is what turned the same window positive.
 
 ---
 
